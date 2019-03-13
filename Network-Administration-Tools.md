@@ -4,8 +4,9 @@ Administrator bertanggung jawab atas keamanan dari jaringan dan untuk menetapkan
 <br>
 
 **Tools - Tools Network Administration**
-1.Tools untuk analisis network
-2.Tools untuk melakukan scanning
-3.Tools untuk memantau traffic jaringan
+<br>
+1. Tools untuk analisis network<br>
+2. Tools untuk melakukan scanning<br>
+3. Tools untuk memantau traffic jaringan
 <br>
 
