@@ -5,6 +5,6 @@ Domain Name System (DNS) Adalah sebuah aplikasi service di internet yang menerje
 **Prinsip Kerja DNS Server**<br>
 DNS menggunakan relasi client – server untuk resolusi nama. Pada saat client mencari satu host, maka ia akan mengirimkan query ke server DNS. Query adalah satu permintaan untuk resolusi nama yang dikirimkan ke server DNS.<br>
 
-**Instalasi dan Konfigurasi DNS Server Pada Ubuntu Server 16**
-*Konfigurasi Ip Address*
+**Instalasi dan Konfigurasi DNS Server Pada Ubuntu Server 16**<br>
+*Konfigurasi IP Address*<br>
 '''nano /etc/network/interface'''
