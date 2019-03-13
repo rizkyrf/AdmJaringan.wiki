@@ -7,5 +7,5 @@ DNS menggunakan relasi client – server untuk resolusi nama. Pada saat client m
 
 <h1>Instalasi dan Konfigurasi DNS Server Pada Ubuntu Server 16</h1><br>
 *Konfigurasi IP Address*<br>
-<>nano /etc/network/interface<><br>
+<nano /etc/network/interface>
 Lanjut dengan, konfigurasi ip address dibawah<br>
