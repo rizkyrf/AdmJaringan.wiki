@@ -28,11 +28,11 @@ Administrator bertanggung jawab atas keamanan dari jaringan dan untuk menetapkan
 4. NetscanTools Pro : Netscantools Pro adalah alat investigasi yang mengumpulkan informasi tentang internet atau LAN lokal pengguna, alamat IP, port, dan banyak jaringan lain yang lebih spesifik.<br>
 5. Superscan : Superscan adalah port scanner yang menghubungkan yang berbasis TCP port pinger dan hostname resolver. Teknik asinkronisasi multithread membuat program ini sangat cepat dan fleksibel.
 <br>
-***Tools Untuk Memantau Traffik Jaringan***
+**Tools Untuk Memantau Traffic Jaringan**
 <br>
 
 1. Ntop: Ntop dalah tool untuk melihat traffik di network dan menampilkannya untuk kita dalam bentuk yang luar biasa hebat. NTOP melakukan probing hampir sama dengan program top pada linux sehingga admin dapat melihat aktifitas network dengan mudahnya.<br>
-2. Iptraf : IPTraf adalah monitor LAN yang ringan tetapi powerful. Ia mempunyai interface ncurses dan jalan di sebuah command shell. IPTraf memerlukan waktu untuk mengukur trafik yang diamati, dan lalu menampilkan berbagai statistik jaringan termasuk koneksi TCP dan UDP, ICMP dan informasi OSPF, arus trafik, IP checksum kesalahan, dan lebih banyak lagi. Sederhana untuk menggunakan program yang memakai sumber daya sistem minimal.<br>
+2. IPTraf : IPTraf adalah monitor LAN yang ringan tetapi powerful. Ia mempunyai interface ncurses dan jalan di sebuah command shell. IPTraf memerlukan waktu untuk mengukur trafik yang diamati, dan lalu menampilkan berbagai statistik jaringan termasuk koneksi TCP dan UDP, ICMP dan informasi OSPF, arus trafik, IP checksum kesalahan, dan lebih banyak lagi. Sederhana untuk menggunakan program yang memakai sumber daya sistem minimal.<br>
 3. Cacti : Cacti adalah sebuah front-end untuk RRDtool. Ia menyimpan seluruh informasi yang diperlukan untuk membuat grafik di sebuah database MySQL.<br>
 4. MRTG : MRTG (the Multi Router Traffik Grapher) Adalah aplikasi yang digunakan untuk memantau beban trafik pada link jaringan.<br>
 5. Nagios: Nagios merupakan sebuah perangkat lunak yang sangat berguna dalam administrasi jaringan terutama jika jaringan yang dikelola memiliki ukuran yang cukup besar.
