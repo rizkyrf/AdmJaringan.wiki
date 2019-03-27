@@ -1,6 +1,6 @@
 -> Instalasi Telnet
 
-``apt-get -y install telnet
+`apt-get -y install telnet`
 
 -> Cara Remote Menggunakan Telnet
 
